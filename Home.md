@@ -4,3 +4,4 @@ Welcome to the image-dumping wiki!
 
 https://github.com/user-attachments/assets/4257e490-7d96-44f0-82d9-daa5a64a147c
 
+<img width="1444" height="1080" alt="output_15fps_trimmed-0002" src="https://github.com/user-attachments/assets/c0ccebb5-4e83-491f-9fd2-4e57887e771d" />
